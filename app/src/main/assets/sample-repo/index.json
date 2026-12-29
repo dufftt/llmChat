@@ -1,0 +1,37 @@
+{
+  "repoName": "Bundled Sample MCP Extensions",
+  "repoVersion": 1,
+  "extensions": [
+    {
+      "id": "ext.search.duckduckgo",
+      "name": "DuckDuckGo Search",
+      "version": "1.0.0",
+      "tier": "TIER_1_JS",
+      "downloadUrl": "asset://plugins/ddg-search-1.0.0.js",
+      "sha256": "437c77e8f6104c4e11460dcec650429c386e99475a74726fa09d97e4cdfae50c",
+      "permissions": ["network:http"],
+      "description": "HTML search scraper for live web context with 5-minute isolated KV cache."
+    },
+    {
+      "id": "ext.knowledge.wikipedia",
+      "name": "Wikipedia Summary",
+      "version": "1.0.0",
+      "tier": "TIER_1_JS",
+      "downloadUrl": "asset://sample-repo/wikipedia-summary-1.0.0.js",
+      "sha256": "c552cb22ba22ab57fbe1f9c0aad64b1837d633805a1529e5c956cb1f64866f87",
+      "permissions": ["network:http"],
+      "description": "Fetches concise topic summaries from Wikipedia REST API."
+    },
+    {
+      "id": "ext.rag.sqlite",
+      "name": "Local SQLite RAG",
+      "version": "1.0.0",
+      "tier": "TIER_2_APK",
+      "packageName": "com.llmchat.ext.rag",
+      "downloadUrl": "https://example.com/apks/local-rag-1.0.0.apk",
+      "sha256": "...",
+      "permissions": ["storage:read", "native:compute"],
+      "description": "Companion AIDL service for local embeddings and cosine similarity search."
+    }
+  ]
+}
